@@ -157,13 +157,18 @@ Contributions are welcome! Please open a Pull Request to add or update SaaS plat
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/#ishandutta2007/Awesome-Expense-Tracking-Management&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Expense-Tracking-Management&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Expense-Tracking-Management&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Expense-Tracking-Management&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Expense-Tracking-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Expense-Tracking-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Expense Tracking & Spend Management**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your finance, FinOps, or engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates
 
 ---
 
