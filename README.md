@@ -61,7 +61,7 @@ The global **expense management and corporate spend software** market is estimat
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting incoming receipt emails/Slack uploads to AI OCR extraction (`Docling`/Vision LLMs), policy checks, manager approval buttons, and ERP journal posting.
@@ -174,4 +174,4 @@ Thank you for exploring **Awesome Expense Tracking & Spend Management**! If you 
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, valuations, and GitHub Stars_Counts are compiled from public sources and may change over time. Always verify current terms on each vendor's or project's official website.
+Pricing, free tier limits, valuations, and GitHub_Stars_Counts are compiled from public sources and may change over time. Always verify current terms on each vendor's or project's official website.
