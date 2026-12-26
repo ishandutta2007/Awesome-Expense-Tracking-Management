@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Expense-Tracking-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Expense-Tracking-Management?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Expense-Tracking-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Expense-Tracking-Management?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -61,90 +61,90 @@ The global **expense management and corporate spend software** market is estimat
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine connecting incoming receipt emails/Slack uploads to AI OCR extraction (`Docling`/Vision LLMs), policy checks, manager approval buttons, and ERP journal posting.
 
-- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
+- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub_Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
   Multilingual open-source OCR toolkit widely used to extract merchant names, dates, tax amounts, and itemized line tables from crumpled receipts and PDF invoices.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready open-source BI and data visualization platform used by finance teams for real-time spend analytics, budget-vs-actuals dashboards, and anomaly detection.
 
-- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** [![GitHub stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers)  
+- **[Docling (`docling-project/docling`)](https://github.com/docling-project/docling)** [![GitHub_Stars](https://img.shields.io/github/stars/docling-project/docling?style=social&color=white)](https://github.com/docling-project/docling/stargazers)  
   IBM Research open-source AI document parser converting PDFs, scanned receipts, and invoices into structured JSON/Markdown for automated expense pipelines.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative turning SQL databases into collaborative spreadsheets for departmental spend trackers, approval queues, and per-diem calculators.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting mobile/email receipt submission, manager approval workflows, mileage/fleet tracking, customer re-invoicing, and double-entry accounting reconciliation.
 
-- **[Maybe (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+- **[Maybe (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub_Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
   Modern self-hosted open-source personal & business finance OS with multi-account expense tracking, net-worth analytics, and bank sync.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Fast, self-hosted open-source BI tool for building interactive corporate spend dashboards, vendor cost breakdowns, and reimbursement SLA reports.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Leading self-hosted document management system that watches email/mobile receipt uploads, runs Tesseract OCR, auto-tags vendors and expense categories via ML, and archives tax-compliant receipts.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Flagship open-source enterprise ERP suite offering employee expense claims, advance requests, receipt attachments, multi-level manager approvals, cost-center budgets, and direct General Ledger posting.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source low-code internal app builder enabling finance teams to launch custom mobile receipt-capture portals and multi-step reimbursement approval apps over PostgreSQL.
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused open-source envelope budgeting and expense tracking engine written in TypeScript offering instant multi-account reconciliation, scheduled expenses, and custom reports.
 
-- **[Budibase (`Budibase/budibase`)](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase (`Budibase/budibase`)](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Open-source low-code platform for building internal expense-claim forms, approval workflows, and finance ops portals.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Battle-tested, feature-rich self-hosted open-source financial and expense manager built with PHP/Laravel supporting double-entry bookkeeping, strict rule-based auto-categorization, budgets, and CSV/bank imports.
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   High-performance distributed financial accounting database designed for mission-critical double-entry ledgering, corporate card authorization, and real-time spend limits.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Self-hosted open-source electronic signature platform used to collect auditable employee corporate-card policy acknowledgments and vendor payment authorizations.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid widely used by finance ops teams to build custom departmental spend trackers and per-diem calculators.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Popular open-source invoicing and expense-tracking platform enabling teams and agencies to log billable project expenses, attach vendor receipts, and convert expenses directly into client invoices.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Modern, self-hosted open-source accounting and expense management software built with Laravel and Vue.js featuring vendor bills, expense categorization, multi-currency tracking, and cash-flow reports.
 
-- **[Wallos (`ellite/Wallos`)](https://github.com/ellite/Wallos)** [![GitHub stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
+- **[Wallos (`ellite/Wallos`)](https://github.com/ellite/Wallos)** [![GitHub_Stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
   Clean, self-hosted open-source SaaS subscription and recurring vendor spend tracker helping IT and finance teams monitor renewals, seat costs, and multi-currency software expenses.
 
-- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source invoicing and expense tracker for freelancers and SMBs with receipt uploads, tax breakdowns, and multi-currency support.
 
-- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight, modular open-source ERP suite including a dedicated Expense Reports & Mileage module with tax rates, approval workflows, and direct bank payment reconciliation.
 
-- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Auditable, Git-friendly open-source Plain Text Accounting engine with web UI (`Fava`) for tracking multi-currency expenses, reimbursements, and tax-ready ledger reports.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Popular open-source time and project expense tracking platform featuring expense plugins, per-project budget caps, multi-currency rates, and client billing exports.
 
-- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Fast, reliable Plain Text Accounting CLI and web/TUI tool for double-entry expense tracking, budgeting, and financial reporting.
 
-- **[GnuCash (`gnucash/gnucash`)](https://github.com/gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/gnucash/gnucash?style=social&color=white)](https://github.com/gnucash/gnucash/stargazers)  
+- **[GnuCash (`gnucash/gnucash`)](https://github.com/gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/gnucash/gnucash?style=social&color=white)](https://github.com/gnucash/gnucash/stargazers)  
   Classic open-source double-entry accounting software supporting small-business expense tracking, vendor bills, and scheduled transactions.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Fast, modern open-source financial accounting and expense platform built with TypeScript, Node.js, and React providing double-entry ledgers, receipt attachments, and real-time P&L tracking.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Modern open-source programmable double-entry financial ledger backend written in Go—ideal for fintech teams building custom corporate card authorization, virtual wallets, and spend limits.
 
 ---
@@ -174,4 +174,4 @@ Thank you for exploring **Awesome Expense Tracking & Spend Management**! If you 
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, valuations, and GitHub star counts are compiled from public sources and may change over time. Always verify current terms on each vendor's or project's official website.
+Pricing, free tier limits, valuations, and GitHub Stars_Counts are compiled from public sources and may change over time. Always verify current terms on each vendor's or project's official website.
